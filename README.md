@@ -63,117 +63,67 @@ The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE
 
 ## Open-Source GitHub Projects
 
-
-
-- **[OpenZiti](https://github.com)**  
-
-  Programmable open-source zero-trust networking platform embedding identity-first routing, mTLS, and micro-segmentation directly into applications and edge routers with zero open inbound ports.
-
-
-
-- **[Pomerium](https://github.com)**  
-
-  Open-source identity-aware access proxy enforcing continuous OIDC authentication, device posture checks, and context-aware authorization for clientless B2B/B2C web and TCP access.
-
-
-
-- **[NetBird](https://github.com)**  
-
-  Open-source WireGuard-based zero-trust overlay network combining automated NAT traversal, SSO/IdP integration, granular peer ACLs, and cross-organization access management.
-
-
-
-- **[Headscale](https://github.com)**  
-
-  Self-hosted, open-source implementation of the Tailscale control server enabling organizations to run private multi-user and multi-namespace WireGuard mesh networks.
-
-
-
-- **[Pangolin](https://github.com)**  
-
-  Self-hosted tunneled reverse proxy and identity-aware gateway (built on WireGuard and Traefik) providing Cloudflare Tunnel-like secure external access to private applications.
-
-
-
-- **[Cloudflare `cloudflared` (Argo Tunnel Client)](https://github.com)**  
-
-  Open-source tunneling daemon establishing outbound-only encrypted connections from private infrastructure to edge proxies without exposing public IP addresses.
-
-
-
-- **[Teleport](https://github.com)**  
-
-  Open-source infrastructure identity and zero-trust access platform providing certificate-based SSH, Kubernetes, database, and internal web app access for internal and B2B partner engineers.
-
-
-
-- **[Apache Guacamole](https://github.com)**  
-
-  Clientless open-source remote desktop gateway supporting RDP, VNC, and SSH directly over HTML5 browsers—ideal for isolated B2B vendor and contractor access.
-
-
-
-- **[Keycloak](https://github.com)**  
-
-  CNCF open-source Identity and Access Management (IAM) server supporting B2B multi-realm/organization SAML/OIDC identity brokering, B2C social login, and Passkeys/WebAuthn.
-
-
-
-- **[Ory Oathkeeper](https://github.com)**  
-
-  Cloud-native open-source Identity and Access Proxy (IAP) that authenticates, authorizes, and translates external B2B/B2C requests into signed internal JWTs.
-
-
-
-- **[Nebula (Defined Networking)](https://github.com)**  
-
-  Scalable open-source overlay networking tool built at Slack using Noise Protocol cryptography and mutual certificate authentication for encrypted cross-site connectivity.
-
-
-
-- **[Innernet](https://github.com)**  
-
-  Private, self-hosted network system built on WireGuard featuring CIDR-based access control lists and clean peer management for distributed teams and partners.
-
-
-
-- **[Firezone](https://github.com)**  
-
-  Open-source, WireGuard-based zero-trust access platform offering policy-driven resource routing, OIDC/SAML SSO integration, and split-tunnel client connectivity.
-
-
-
-- **[Authelia](https://github.com)**  
-
-  Lightweight, self-hosted authentication and authorization server providing OpenID Connect 1.0, WebAuthn/2FA, and granular forward-auth access rules for Traefik, Nginx, and Caddy.
-
-
-
-- **[frp (Fast Reverse Proxy)](https://github.com)**  
-
+- **[frp (Fast Reverse Proxy)](https://github.com/fatedier/frp)** [![GitHub stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
   High-performance open-source reverse proxy supporting TCP, UDP, HTTP, HTTPS, and STCP secret-peer-to-peer tunneling to securely expose internal services behind NAT/firewalls.
 
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+  Self-hosted, open-source implementation of the Tailscale control server enabling organizations to run private multi-user and multi-namespace WireGuard mesh networks.
 
+- **[Tailscale (OSS Client)](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+  Open-source WireGuard-based mesh VPN client and node agent powering zero-config peer-to-peer encrypted connectivity and cross-organization node sharing.
 
-- **[rathole](https://github.com)**  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  CNCF open-source Identity and Access Management (IAM) server supporting B2B multi-realm/organization SAML/OIDC identity brokering, B2C social login, and Passkeys/WebAuthn.
 
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+  Open-source WireGuard-based zero-trust overlay network combining automated NAT traversal, SSO/IdP integration, granular peer ACLs, and cross-organization access management.
+
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  Lightweight, self-hosted authentication and authorization server providing OpenID Connect 1.0, WebAuthn/2FA, and granular forward-auth access rules for Traefik, Nginx, and Caddy.
+
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Open-source Identity Provider (IdP) and reverse-proxy outpost supporting SAML, OAuth2/OIDC, LDAP, and SCIM for unified B2B/B2C application access.
+
+- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+  Self-hosted tunneled reverse proxy and identity-aware gateway (built on WireGuard and Traefik) providing Cloudflare Tunnel-like secure external access to private applications.
+
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  Open-source infrastructure identity and zero-trust access platform providing certificate-based SSH, Kubernetes, database, and internal web app access for internal and B2B partner engineers.
+
+- **[Nebula (Defined Networking)](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+  Scalable open-source overlay networking tool built at Slack using Noise Protocol cryptography and mutual certificate authentication for encrypted cross-site connectivity.
+
+- **[Cloudflare `cloudflared` (Argo Tunnel Client)](https://github.com/cloudflare/cloudflared)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
+  Open-source tunneling daemon establishing outbound-only encrypted connections from private infrastructure to edge proxies without exposing public IP addresses.
+
+- **[rathole](https://github.com/rapiz1/rathole)** [![GitHub stars](https://img.shields.io/github/stars/rapiz1/rathole?style=social&color=white)](https://github.com/rapiz1/rathole/stargazers)  
   Lightweight, high-throughput, Noise-encrypted open-source reverse proxy written in Rust for securely exposing local/private services across NAT boundaries.
 
+- **[Firezone](https://github.com/firezone/firezone)** [![GitHub stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
+  Open-source, WireGuard-based zero-trust access platform offering policy-driven resource routing, OIDC/SAML SSO integration, and split-tunnel client connectivity.
 
+- **[Innernet](https://github.com/tonarino/innernet)** [![GitHub stars](https://img.shields.io/github/stars/tonarino/innernet?style=social&color=white)](https://github.com/tonarino/innernet/stargazers)  
+  Private, self-hosted network system built on WireGuard featuring CIDR-based access control lists and clean peer management for distributed teams and partners.
+
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  Open-source identity-aware access proxy enforcing continuous OIDC authentication, device posture checks, and context-aware authorization for clientless B2B/B2C web and TCP access.
+
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  Programmable open-source zero-trust networking platform embedding identity-first routing, mTLS, and micro-segmentation directly into applications and edge routers with zero open inbound ports.
+
+- **[Ory Oathkeeper](https://github.com/ory/oathkeeper)** [![GitHub stars](https://img.shields.io/github/stars/ory/oathkeeper?style=social&color=white)](https://github.com/ory/oathkeeper/stargazers)  
+  Cloud-native open-source Identity and Access Proxy (IAP) that authenticates, authorizes, and translates external B2B/B2C requests into signed internal JWTs.
+
+- **[Apache Guacamole](https://github.com/apache/guacamole-client)** [![GitHub stars](https://img.shields.io/github/stars/apache/guacamole-client?style=social&color=white)](https://github.com/apache/guacamole-client/stargazers)  
+  Clientless open-source remote desktop gateway supporting RDP, VNC, and SSH directly over HTML5 browsers—ideal for isolated B2B vendor and contractor access.
 
 ### Additional Strong Open-Source Options
 
-
-
-- **[WireGuard](https://github.com)** for the fast, modern, audited kernel-level VPN protocol underpinning modern zero-trust mesh networks.
-
-- **[ZITADEL](https://github.com)** for a cloud-native open-source B2B/B2C identity platform featuring self-service multi-tenant organizations and federated SSO.
-
-- **[oauth2-proxy](https://github.com)** for a lightweight reverse proxy providing OIDC/OAuth2 authentication in front of internal web dashboards and B2B portals.
-
-- **[Traefik Proxy](https://github.com)** for a cloud-native edge router supporting automatic mTLS, Let's Encrypt, and ForwardAuth middleware integration.
-
-- **[BoringTun (Cloudflare)](https://github.com)** for a high-speed user-space implementation of the WireGuard protocol written in Rust.
+- **[Traefik Proxy](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers) for a cloud-native edge router supporting automatic mTLS, Let's Encrypt, and ForwardAuth middleware integration.
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers) for a cloud-native open-source B2B/B2C identity platform featuring self-service multi-tenant organizations and federated SSO.
+- **[oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers) for a lightweight reverse proxy providing OIDC/OAuth2 authentication in front of internal web dashboards and B2B portals.
+- **[BoringTun (Cloudflare)](https://github.com/cloudflare/boringtun)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/boringtun?style=social&color=white)](https://github.com/cloudflare/boringtun/stargazers) for a high-speed user-space implementation of the WireGuard protocol written in Rust.
+- **[WireGuard](https://github.com/WireGuard/wireguard-tools)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-tools?style=social&color=white)](https://github.com/WireGuard/wireguard-tools/stargazers) for the fast, modern, audited kernel-level VPN protocol underpinning modern zero-trust mesh networks.
 
 
 
