@@ -1,18 +1,12 @@
-# Awesome-B2B-B2C-Secure-Connectivity
+# Awesome B2B & B2C Secure Connectivity
 
-## Top B2B/B2C Secure Connectivity Ecosystem
+## Top Zero-Trust Network Access (ZTNA), SASE & Identity-Aware Proxy Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Zero-Trust Network Access (ZTNA), Clientless B2B Partner & B2C Customer Application Access, Identity-Aware Proxies & Federated Overlay Networks*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Zero-Trust Network Access (ZTNA), Clientless B2B Partner & B2C Customer Application Access, Identity-Aware Proxies (IAP), and Federated WireGuard Overlay Networks*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **B2B/B2C Secure Connectivity**. These tools replace legacy site-to-site VPNs, DMZ bastions, and exposed firewalls with Zero-Trust Network Access (ZTNA), identity-aware reverse proxies, clientless browser-based partner portals, and encrypted mesh overlays—enabling third-party contractors, B2B supply-chain partners, and B2C customers to securely access specific applications without network-level lateral exposure.
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **B2B and B2C Secure Connectivity**. Modern engineering and security teams use these solutions to replace legacy site-to-site VPNs, DMZ bastions, and exposed firewalls with Zero-Trust Network Access (ZTNA), identity-aware reverse proxies, clientless browser-based partner portals, and encrypted mesh overlays—enabling third-party contractors, B2B supply-chain partners, and B2C customers to securely access private applications without network-level lateral exposure.
 
 
 
