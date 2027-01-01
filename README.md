@@ -24,23 +24,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE) market for B2B/B2C secure connectivity is valued at approximately **$15B–$20B+ annually** and growing rapidly as enterprises replace legacy VPNs. The sector is **moderately fragmented**, with large enterprise SASE/IAM incumbents (Palo Alto Networks, Zscaler, Okta, Cloudflare) competing alongside agile, developer-focused mesh and ZTNA specialists (Tailscale, Twingate) and a thriving open-source ecosystem.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +55,7 @@ The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[frp (Fast Reverse Proxy)](https://github.com/fatedier/frp)** [![GitHub stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
   High-performance open-source reverse proxy supporting TCP, UDP, HTTP, HTTPS, and STCP secret-peer-to-peer tunneling to securely expose internal services behind NAT/firewalls.
@@ -113,7 +111,7 @@ The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE
 - **[Apache Guacamole](https://github.com/apache/guacamole-client)** [![GitHub stars](https://img.shields.io/github/stars/apache/guacamole-client?style=social&color=white)](https://github.com/apache/guacamole-client/stargazers)  
   Clientless open-source remote desktop gateway supporting RDP, VNC, and SSH directly over HTML5 browsers—ideal for isolated B2B vendor and contractor access.
 
-### Additional Strong Open-Source Options
+### 🛠️ Additional Strong Open-Source Options
 
 - **[Traefik Proxy](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers) for a cloud-native edge router supporting automatic mTLS, Let's Encrypt, and ForwardAuth middleware integration.
 - **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers) for a cloud-native open-source B2B/B2C identity platform featuring self-service multi-tenant organizations and federated SSO.
@@ -127,7 +125,7 @@ The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -145,7 +143,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
