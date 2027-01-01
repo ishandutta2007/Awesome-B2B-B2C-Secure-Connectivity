@@ -1,3 +1,5 @@
+![Awesome B2B & B2C Secure Connectivity Banner](assets/banner.svg)
+
 # Awesome B2B & B2C Secure Connectivity
 
 ## Top Zero-Trust Network Access (ZTNA), SASE & Identity-Aware Proxy Ecosystem
