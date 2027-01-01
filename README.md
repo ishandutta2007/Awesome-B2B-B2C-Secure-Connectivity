@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Zero-Trust Network Access (ZTNA) and Secure Access Service Edge (SASE) market for B2B/B2C secure connectivity is valued at approximately **$15B–$20B+ annually** and growing rapidly as enterprises replace legacy VPNs. The sector is **moderately fragmented**, with large enterprise SASE/IAM incumbents (Palo Alto Networks, Zscaler, Okta, Cloudflare) competing alongside agile, developer-focused mesh and ZTNA specialists (Tailscale, Twingate) and a thriving open-source ecosystem.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
