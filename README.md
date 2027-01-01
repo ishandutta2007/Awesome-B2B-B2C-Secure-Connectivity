@@ -159,6 +159,8 @@ Star the repo if you find it useful!
 
 - Self-hosted open-source solutions require proper TLS certificate automation, rate limiting/DDoS protection at the edge, and continuous access audit logging.
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-B2B-B2C-Secure-Connectivity&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-B2B-B2C-Secure-Connectivity&type=date&legend=top-left)
 
 ---
