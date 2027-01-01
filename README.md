@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zscaler B2B/B2C Secure Connectivity (Private Access & Browser Access)](https://zscaler.com)**  
-
-  Cloud-native Zero-Trust Exchange delivering agentless, browser-based B2B partner and B2C customer access to private applications with micro-segmentation and zero attack-surface exposure.
-
-
-
-- **[Cloudflare Zero Trust (Access & Tunnel)](https://cloudflare.com)**  
-
-  Global edge ZTNA and identity-aware proxy platform securing B2B contractor and B2C user access to internal web, SSH, RDP, and SaaS applications without inbound firewall ports.
-
-
-
-- **[Tailscale](https://tailscale.com)**  
-
-  WireGuard-based zero-config mesh VPN and ZTNA platform enabling cross-organization B2B node sharing, granular ACLs, Tailscale Funnel, and SSO-enforced private access.
-
-
-
-- **[Twingate](https://twingate.com)**  
-
-  Modern cloud ZTNA solution replacing corporate and partner VPNs with identity-first, split-tunnel access to private cloud and on-premises resources.
-
-
-
-- **[Palo Alto Networks Prisma Access](https://paloaltonetworks.com)**  
-
-  Cloud-delivered SASE and ZTNA 2.0 platform providing continuous trust verification, clientless B2B partner access, and deep Layer-7 threat inspection.
-
-
-
-- **[Okta (Customer & Workforce Identity Cloud)](https://okta.com)**  
-
-  Enterprise identity platform providing B2B multi-tenant organization federation, B2C Customer Identity (CIAM), Adaptive MFA, and centralized SSO across external portals.
-
-
-
-- **[Auth0 (Okta Customer Identity)](https://auth0.com)**  
-
-  Developer-centric B2C and B2B identity platform offering branded Universal Login, B2B Organizations, enterprise SAML/OIDC federation, and fine-grained authorization.
-
-
-
-- **[Cato Networks (Cato SASE Cloud & ZTNA)](https://catonetworks.com)**  
-
-  Converged SASE platform offering both client-based and clientless browser-based ZTNA for third-party B2B vendors alongside global backbone optimization.
-
-
-
-- **[Netskope Private Access (NPA)](https://netskope.com)**  
-
-  Cloud-native ZTNA service delivering zero-trust application-level connectivity for remote employees, B2B contractors, and third-party partners with inline DLP.
-
-
-
-- **[Akamai Enterprise Application Access (EAA)](https://akamai.com)**  
-
-  Cloud-based identity-aware proxy and ZTNA solution granting external partners and users least-privilege browser access to internal applications without network exposure.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Zscaler B2B/B2C Secure Connectivity](https://zscaler.com)** | Cloud-native Zero-Trust Exchange delivering agentless, browser-based B2B partner and B2C customer access to private applications with micro-segmentation and zero attack-surface exposure. | Starts at ~$140/user/yr (50-user min) | Guided PoC / sandbox evaluation via sales |
+| **[Cloudflare Zero Trust](https://cloudflare.com)** | Global edge ZTNA and identity-aware proxy platform securing B2B contractor and B2C user access to internal web, SSH, RDP, and SaaS applications without inbound firewall ports. | Starts at $7/user/mo (Pay-as-you-go) | Up to 50 users free forever, 3 locations, 24h logs |
+| **[Tailscale](https://tailscale.com)** | WireGuard-based zero-config mesh VPN and ZTNA platform enabling cross-organization B2B node sharing, granular ACLs, Tailscale Funnel, and SSO-enforced private access. | Starts at $8/user/mo (Standard) | Up to 6 users (non-commercial), 50 tagged resources, 3 ACL groups |
+| **[Twingate](https://twingate.com)** | Modern cloud ZTNA solution replacing corporate and partner VPNs with identity-first, split-tunnel access to private cloud and on-premises resources. | Starts at $5/user/mo (Teams, billed annually) | Up to 5 users free forever (Starter), limited connectors |
+| **[Palo Alto Networks Prisma Access](https://paloaltonetworks.com)** | Cloud-delivered SASE and ZTNA 2.0 platform providing continuous trust verification, clientless B2B partner access, and deep Layer-7 threat inspection. | Starts at ~$110/user/yr (quote-based) | 30-day evaluation via partner/cloud marketplace promos |
+| **[Okta (Workforce Identity Cloud)](https://okta.com)** | Enterprise identity platform providing B2B multi-tenant organization federation, B2C Customer Identity (CIAM), Adaptive MFA, and centralized SSO across external portals. | Starts at $6/user/mo ($1,500/yr min) | 30-day free trial (10 MAU on Integrator Free Plan) |
+| **[Auth0 (Okta Customer Identity)](https://auth0.com)** | Developer-centric B2C and B2B identity platform offering branded Universal Login, B2B Organizations, enterprise SAML/OIDC federation, and fine-grained authorization. | Starts at $35/mo (B2C) or $150/mo (B2B) | Up to 25,000 MAUs free forever, 5 Organizations, 1 Enterprise Connection |
+| **[Cato Networks (Cato SASE Cloud)](https://catonetworks.com)** | Converged SASE platform offering both client-based and clientless browser-based ZTNA for third-party B2B vendors alongside global backbone optimization. | Quote-based per user & site bandwidth | Guided SASE/ZTNA free trial environment via sales |
+| **[Netskope Private Access (NPA)](https://netskope.com)** | Cloud-native ZTNA service delivering zero-trust application-level connectivity for remote employees, B2B contractors, and third-party partners with inline DLP. | Quote-based per user/yr | 14-day guided hands-on lab trial via sales |
+| **[Akamai Enterprise Application Access (EAA)](https://akamai.com)** | Cloud-based identity-aware proxy and ZTNA solution granting external partners and users least-privilege browser access to internal applications without network exposure. | Quote-based enterprise licensing | Limited-duration vetted evaluation trial via sales |
 
 
 
